@@ -24,6 +24,6 @@ hello/src/main/meta-files/init-sql.txt
 * commons-fileupload 一个文件上传解析库
 * ibatis 数据库映射工具
 
-*** 不过，你只要用了maven, 直接使用maven命令，上面的依赖库自动依赖。 **
+*** 不过，你只要用了maven, 直接使用maven命令，上面的依赖库自动依赖。 ***
 
 
