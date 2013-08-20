@@ -9,10 +9,10 @@
 
 
 # 2. 环境要求
-必须环境：Jdk 1.5及以上版本
-强依赖：maven2，servlet API 2.4, slf4j 1.6.4
-可以不依赖，但是强烈建议联合使用：Spring 2.5.6 及以上版本，
-其他依赖（强烈建议使用）：
+* 必须环境：jdk 1.5及以上版本，强烈建议jdk 1.6版本及以上
+* 强依赖：maven2，servlet API 2.4, slf4j 1.6.4
+* Spring 2.5.6 及以上版本（弱依赖），强烈建议使用
+* 其他依赖（强烈建议使用）：
 * Druid 数据库连接池 https://github.com/metamx/druid (工程默认是c3p0)
 * Fastjson 最快的json解析生成工具 https://github.com/AlibabaTech/fastjson
 * Velocity 一个apache开源组织下的文本模板库
@@ -21,5 +21,4 @@
 * ibatis 数据库映射工具
 
 *** 不过，你只要用了maven, 直接使用maven命令，上面的依赖库自动依赖。 ***
-
 
