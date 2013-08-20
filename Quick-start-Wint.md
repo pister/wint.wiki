@@ -16,7 +16,6 @@
 * Druid 数据库连接池 https://github.com/metamx/druid (工程默认是c3p0)
 * Fastjson 最快的json解析生成工具 https://github.com/AlibabaTech/fastjson
 * Velocity 一个apache开源组织下的文本模板库
-* cglib java的class文件修改工具
 * commons-fileupload 一个文件上传解析库
 * ibatis 数据库映射工具
 
