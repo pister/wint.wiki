@@ -7,5 +7,9 @@
 * 然后再输入 mvn wint:run 这样一个基本的web工程已经启动了
 * 访问一下 http://127.0.0.1:8080 开始你的wint开发之旅吧~
 
-
+# 快速开发
+* 现在我们来做一个学生管理系统
+* 用你喜欢的开发工具导入刚才生成的hello, 它是哥maven工程
+* 找到 com.yourdomain.hello.biz.dal.domain这个package，增加一个数据类
+* `StudentDO`
 
