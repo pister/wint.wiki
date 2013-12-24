@@ -12,9 +12,9 @@
 * 用你喜欢的开发工具导入刚才生成的hello, 它是哥maven工程
 * 找到 com.yourdomain.hello.biz.dal.domain这个package，增加一个数据类
 `public class StudentDO {
- private int id;
- private String name;
- private String addr;
- private Date birth;
+ *private int id;
+ *private String name;
+ *private String addr;
+ *private Date birth;
 }`
 
