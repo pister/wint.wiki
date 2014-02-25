@@ -7,5 +7,5 @@
 * 然后再输入 mvn wint:run 这样一个基本的web工程已经启动了
 * 访问一下 http://127.0.0.1:8080 开始你的wint开发之旅吧~
 
-h2 [详细教程](https://github.com/pister/wint/wiki/%E6%95%99%E7%A8%8B)
+ [详细教程](https://github.com/pister/wint/wiki/%E6%95%99%E7%A8%8B)
 
