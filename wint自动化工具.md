@@ -1,10 +1,10 @@
-wint提供了一套快速生成代码的工程，不过首先你要按照wint-framework及maven-wint-plugin，安装方法也很简单，直接在wint目录下
+wint提供了一套快速生成代码的工程，不过首先你要安装wint-framework及maven-wint-plugin，安装方法也很简单，直接在wint目录下
 ```
 mvn install
 ```
-即可。
+
 ## 快速生成wint工程
-输入
+
 ```
 mvn wint:gen
 ```
